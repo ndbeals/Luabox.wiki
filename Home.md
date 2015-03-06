@@ -1,2 +1,1 @@
-Welcome to the Luabox wiki!
- Testing.
+[For documentation, click this link.](http://tgifallen.github.io/Luabox/)
